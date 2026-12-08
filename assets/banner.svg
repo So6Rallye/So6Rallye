@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">So6Rallye</title>
+  <desc id="d">Développeur, maker, entrepreneur. Web, automatisation et impression 3D.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0.35">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.45" stop-color="#1B2140"/>
+      <stop offset="0.8" stop-color="#3B44C9"/>
+      <stop offset="1" stop-color="#00A987"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#g)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#FFFFFF">
+    <text x="64" y="92" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="22" fill-opacity="0.85">&gt; whoami</text>
+    <text x="64" y="168" font-size="52" font-weight="800">Développeur, maker, entrepreneur</text>
+    <text x="64" y="220" font-size="26" fill-opacity="0.9">Web, automatisation et impression 3D</text>
+    <text x="64" y="256" font-size="20" fill-opacity="0.75">Developer, maker, entrepreneur · Web, automation and 3D printing</text>
+  </g>
+</svg>
